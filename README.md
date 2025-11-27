@@ -8,7 +8,7 @@
 
 > We can pass a reference to any immutable object, pure function, closure (which does not change state) to any part of the program without fear of race conditions or data corruption, even with concurrency and asynchrony.
 
-### Meaning
+## Meaning
 
 - Same explicit inputs gives same result
 - No hidden state, no mutation of shared data (Immutable state)
